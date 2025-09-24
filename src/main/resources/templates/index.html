@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spring AI Selenium Agent</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+<div class="chat-container">
+    <div class="chat-header">
+        <h1>AI Selenium Agent</h1>
+        <p>Enter natural language commands to automate browser actions.</p>
+    </div>
+    <div class="chat-messages" id="chat-messages">
+        <!-- Chat messages will be appended here -->
+        <div class="message bot">
+            <p>Hello! How can I help you automate your browser today? Try something like "Navigate to google.com and search for 'cute cat videos'".</p>
+        </div>
+    </div>
+    <div class="chat-input-form">
+        <div class="loading-indicator" id="loading-indicator" style="display: none;">
+            <div class="spinner"></div>
+        </div>
+        <form id="chat-form">
+            <input type="text" id="message-input" placeholder="Type your command here..." autocomplete="off" required>
+            <button type="submit">Send</button>
+        </form>
+    </div>
+</div>
+
+<script src="/js/chat.js"></script>
+</body>
+</html>
